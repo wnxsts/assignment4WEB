@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assignment #4 – Responsive (Media Queries + Bootstrap)</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Zhanel (=^x^=)</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="mainNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#part1">Part 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="#part2">Part 2</a></li>
+          <li class="nav-item"><a class="nav-link" href="#part3">Part 3</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-4 text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Assignment #4 – Responsive Web Design</h1>
+      <p class="text-muted mb-0">
+        Student: <strong>Samatova Zhanel</strong> • Group: <strong>SE-2419</strong>
+      </p>
+    </div>
+  </header>
+
+  <main>
+   
+    <section id="part1" class="py-5 border-top">
+      <div class="container">
+        <h2 class="section-title mb-4">Part 1 — Media Queries</h2>
+
+        <article class="mb-5">
+          <h3 class="mb-3">Task 0 — Responsive Typography</h3>
+          <div class="rwd-typography p-3 rounded-3">
+            <h1 class="rwd-h1">Responsive Heading H1</h1>
+            <h2 class="rwd-h2">Responsive Heading H2</h2>
+            <p class="rwd-p">
+              This paragraph text changes its size with media queries:
+              small on mobile, medium on tablet, larger on desktop.
+            </p>
+          </div>
+        </article>
+
+       
+        <article>
+          <h3 class="mb-3">Task 1 — Responsive Layout (pure CSS)</h3>
+          <p class="text-muted">Desktop: 3 in a row • Tablet: 2 in a row • Mobile: stacked</p>
+
+          <div class="mq-layout">
+            <div class="mq-box">Box 1</div>
+            <div class="mq-box">Box 2</div>
+            <div class="mq-box">Box 3</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+   
+    <section id="part2" class="py-5 border-top">
+      <div class="container">
+        <h2 class="section-title mb-4">Part 2 — Bootstrap Grid</h2>
+
+        <article class="mb-5">
+          <h3 class="mb-3">Task 2 — Bootstrap Responsive Columns</h3>
+          <p class="text-muted">lg: 3 columns (4/4/4) • md: 2+1 • xs: stacked</p>
+
+          <div class="row g-3">
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="demo-tile p-4 text-center rounded-3">Column 1</div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="demo-tile p-4 text-center rounded-3">Column 2</div>
+            </div>
+            <div class="col-lg-4 col-md-12 col-12">
+              <div class="demo-tile p-4 text-center rounded-3">Column 3</div>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <h3 class="mb-3">Task 3 — Bootstrap Navigation Bar</h3>
+          <p class="text-muted">This page’s top navbar is a Bootstrap component (collapses on small screens).</p>
+          <div class="alert alert-info">Scroll to top to see the working navbar.</div>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="part3" class="py-5 border-top">
+      <div class="container">
+        <h2 class="section-title mb-4">Part 3 — Responsive Portfolio (Bootstrap + Media Queries)</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-8 col-md-12">
+            <h3 class="portfolio-title mb-3">Projects</h3>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                  <img src="1.jpg" class="card-img-top" alt="Project screenshot 1">
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Responsive Landing</h5>
+                    <p class="card-text text-muted">Built with Bootstrap grid and custom media queries for perfect spacing.</p>
+                    <a href="#" class="btn btn-primary mt-auto">View</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                  <img src="2.jpg" class="card-img-top" alt="Project screenshot 2">
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Gallery Page</h5>
+                    <p class="card-text text-muted">Grid-based gallery that adapts from 3 to 2 to 1 columns across breakpoints.</p>
+                    <a href="#" class="btn btn-primary mt-auto">View</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                  <img src="3.jpg" class="card-img-top" alt="Project screenshot 3">
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Form & UI</h5>
+                    <p class="card-text text-muted">Accessible form controls with responsive type scale and spacing.</p>
+                    <a href="#" class="btn btn-primary mt-auto">View</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card h-100 shadow-sm hide-on-mobile">
+                  <img src="4.jpg" class="card-img-top" alt="Project screenshot 4">
+                  <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">Extra Project</h5>
+                    <p class="card-text text-muted">This card hides on very small screens via a custom media query.</p>
+                    <a href="#" class="btn btn-primary mt-auto">View</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          
+          <aside class="col-lg-4 col-md-12">
+            <div class="card shadow-sm mb-3">
+              <div class="card-body">
+                <h4 class="card-title mb-2">About Me</h4>
+                <p class="mb-1"><strong>Student:</strong> Write your full name</p>
+                <p class="mb-3"><strong>Group:</strong> Write your group</p>
+                <p class="text-muted">I enjoy building clean, responsive layouts with Bootstrap and custom CSS. Interested in AI and modern front-end practices.</p>
+              </div>
+            </div>
+
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h4 class="card-title mb-2">Contact</h4>
+                <ul class="list-unstyled mb-0">
+                  <li>Email: <a href="mailto:">samatova.zhanel@mail.ru</a></li>
+                  <li>GitHub: <a href="#">https://github.com/wnxsts</a></li>
+                  <li class="hide-on-tablet">Telegram: @zhwnxsts</li>
+                </ul>
+                <div class="small text-muted mt-2"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 mt-5 bg-dark text-white">
+    <div class="container text-center">
+      © 2025 • Assignment #4 • Responsive Web Design
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
